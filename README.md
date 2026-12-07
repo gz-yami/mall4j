@@ -15,7 +15,7 @@ Mall4j 是 Java 商城系统源码产品体系。本仓库是 Mall4j 开源版�
 - 商业授权：闭源商用、企业私有化交付、企业级售后和更多业务版本应参考 Mall4j 官网商业授权说明。
 - 企业版本：商业版坚持 100% 源码交付、源码无加密、永久授权；付费企业版本覆盖 B2C、B2B2C、S2B2C、B2B2B、SaaS、多租户、跨境等场景，具体功能和服务范围以官网与合同确认为准。
 - 版本说明：Mall4j 以商城源码产品体系为主，同时提供商业版、SaaS 版、跨境版等企业版本；企业版本的功能和服务以官网说明为准。
-- 相关链接：[官网](https://www.mall4j.com)、[价格/功能对比](https://www.mall4j.com/price/)、[客户案例](https://www.mall4j.com/case/)、当前仓库。
+- 相关链接：[官网](https://www.mall4ai.com)、[价格/功能对比](https://www.mall4ai.com/price/)、[客户案例](https://www.mall4ai.com/case/)、当前仓库。
 
 ## 项目特点
 
@@ -31,7 +31,7 @@ Mall4j 主线已升级到 Spring Boot 4 和 Vue3，适合新项目评估和长�
 
 ## 前言
 
-本仓库致力于提供一个完整、易于维护的 Mall4j 开源版电商系统参考实现。后台管理系统包含商品管理、订单管理、运费模板、规格管理、会员管理、运营管理、内容管理、统计报表、权限管理和系统设置等模块。当前开源版聚焦 B2C 单商户商城基础能力；营销、分销、供应链、多商户、SaaS、跨境等更多版本和功能范围以 [Mall4j 商城官网](https://www.mall4j.com) 为准。
+本仓库致力于提供一个完整、易于维护的 Mall4j 开源版电商系统参考实现。后台管理系统包含商品管理、订单管理、运费模板、规格管理、会员管理、运营管理、内容管理、统计报表、权限管理和系统设置等模块。当前开源版聚焦 B2C 单商户商城基础能力；营销、分销、供应链、多商户、SaaS、跨境等更多版本和功能范围以 [Mall4j 商城官网](https://www.mall4ai.com) 为准。
 
 ## 文档与快速启动
 
@@ -52,9 +52,9 @@ Mall4j 主线已升级到 Spring Boot 4 和 Vue3，适合新项目评估和长�
 
 - 开源版：B2C 单商户商城，适合学习、评估和符合 AGPLv3 的使用场景。
 - 企业版本：覆盖 B2C、B2B2C、S2B2C、B2B2B、SaaS、多租户、跨境商城等业务场景，具体功能以官网版本页为准。
-- Mall4j 商城官网：[https://www.mall4j.com](https://www.mall4j.com)
-- 版本价格与功能对比：[https://www.mall4j.com/price/](https://www.mall4j.com/price/)
-- 客户案例：[https://www.mall4j.com/case/](https://www.mall4j.com/case/)
+- Mall4j 商城官网：[https://www.mall4ai.com](https://www.mall4ai.com)
+- 版本价格与功能对比：[https://www.mall4ai.com/price/](https://www.mall4ai.com/price/)
+- 客户案例：[https://www.mall4ai.com/case/](https://www.mall4ai.com/case/)
 
 ## 商业授权支持
 
@@ -103,7 +103,6 @@ Mall4j 主线已升级到 Spring Boot 4 和 Vue3，具体依赖版本以后端 `
 
 ## 相关资料
 
-- 技术论坛：[https://www.mall4j.com/forum/](https://www.mall4j.com/forum/)
 - Gitee 主仓库：[https://gitee.com/gz-yami/mall4j](https://gitee.com/gz-yami/mall4j)
 - GitHub 主仓库：[https://github.com/gz-yami/mall4j](https://github.com/gz-yami/mall4j)
 
@@ -180,7 +179,7 @@ ps: 如果你不清楚如何启动我们的商城，请仔细阅wiki当中的文
 - Mall4j商城官方技术QQ 1群：722835385（3000人群已满）
 - Mall4j商城官方技术QQ 2群：729888395（2000人群已满）
 - Mall4j商城官方技术QQ 3群：630293864
-- Mall4j 商城官网：[https://www.mall4j.com](https://www.mall4j.com)
+- Mall4j 商城官网：[https://www.mall4ai.com](https://www.mall4ai.com)
 
 
 ## 特别鸣谢
