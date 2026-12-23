@@ -19,7 +19,7 @@
   "dependencies": {
     "@element-plus/icons-vue": "2.3.1",
     "@smallwei/avue": "3.2.22",
-    "axios": "1.7.9",
+    "axios": "1.21.0",
     "big.js": "6.2.2",
     "crypto-js": "4.2.0",
     "echarts": "5.6.0",
