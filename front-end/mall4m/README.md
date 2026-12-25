@@ -9,9 +9,9 @@
 
 ## 授权
 
-Mall4j官网 https://www.mall4j.com
+Mall4j官网 https://www.mall4j.com?c=g
 
-Mall4j 使用 AGPLv3 开源，请遵守 AGPLv3 的相关条款，或者联系作者获取商业授权(https://www.mall4j.com)
+Mall4j 使用 AGPLv3 开源，请遵守 AGPLv3 的相关条款，或者联系作者获取商业授权(https://www.mall4j.com?c=g)
 
 
 ## 项目链接
@@ -57,6 +57,6 @@ vue中后台：https://gitee.com/gz-yami/mall4v
 
   ![QQ群](https://gitee.com/gz-yami/mall4j/raw/master/screenshot/qqGroup.png)
 
-- 论坛：<http://bbs.mall4j.com>
+- 论坛：<http://bbs.mall4j.com?c=g>
 
 - 商务邮箱：yamitech@163.com
