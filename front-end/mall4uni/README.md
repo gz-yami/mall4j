@@ -87,11 +87,6 @@ uniapp端：https://gitee.com/gz-yami/mall4uni
 
 - Mall4j商城官方技术QQ 1群：722835385（3000人群已满）
 - Mall4j商城官方技术QQ 2群：729888395
-- 如需购买商城商业版源码，请联系商务微信
-
-  ![输入图片说明](https://19838323.s21i.faiusr.com/4/4/ABUIABAEGAAgksmNlAYojomK2gIwrAI4rAI!160x160.png)
-
-
 
 ## mall4cloud微服务商城版本已上线
 https://gitee.com/gz-yami/mall4cloud

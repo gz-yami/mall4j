@@ -2,7 +2,9 @@
 
 ![Mall4j Java商城系统源码](https://images.gitee.com/uploads/images/2019/0711/174845_6db7724e_5094767.png "Mall4j Java商城系统源码")
 
-Mall4j 是 Java 商城系统源码产品体系。本仓库是 Mall4j 开源版主仓库，基于 Spring Boot 4、Sa-Token、MyBatis / MyBatis-Plus、Redis、Vue3 等技术栈实现，开源版面向 B2C 单商户商城场景，包含商品、订单、会员、规格/SKU、购物车、支付、权限、内容和统计等基础能力，适合学习、评估、二次开发和企业商城原型建设。
+Mall4j 是 Java 商城系统源码产品体系。本仓库是 Mall4j 单体开源版主仓库，基于 Spring Boot 4、Sa-Token、MyBatis / MyBatis-Plus、Redis、Vue3 等技术栈实现，开源版面向 B2C 单商户商城场景，包含商品、订单、会员、规格/SKU、购物车、支付、权限、内容和统计等基础能力，适合学习、评估、二次开发和企业商城原型建设。
+
+> 如果你正在选型微服务架构，推荐查看 [Mall4cloud 微服务商城](https://gitee.com/gz-yami/mall4cloud)。项目基于 Spring Cloud，包含平台端、商家端和用户端。
 
 如果你正在选型 Java 商城系统、商城源码或电商系统源码，可以先从本仓库了解 Mall4j 的开源实现；需要多商户、供应链、SaaS、跨境、多端交付或企业级技术支持时，再参考官网版本说明。
 
@@ -55,10 +57,6 @@ Mall4j 主线已升级到 Spring Boot 4 和 Vue3，适合新项目评估和长�
 - Mall4j 商城官网：[https://www.mall4j.com](https://www.mall4j.com?c=g)
 - 版本价格与功能对比：[https://www.mall4j.com/pricing/](https://www.mall4j.com/pricing/?c=g)
 - 客户案例：[https://www.mall4j.com/cases/](https://www.mall4j.com/cases/?c=g)
-
-## 商业授权支持
-
-![商务二维码](screenshot/商务二维码.png)
 
 ## 开源版与企业版本
 
